@@ -162,3 +162,57 @@ What to watch
 For the RBA, the focus is on the statement and the press conference: whether the board signals that further tightening remains on the table, or leans more heavily on the weakening labour market. For the RBNZ, a hike is close to fully expected, so the guidance for 2027 will matter more than the decision itself. Any signal that more hikes are coming would support the kiwi from near multi-year lows.
 
 
+================================================================================
+TITRE : Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready
+DATE  : 07-12-2026 04:13 UTC
+URL   : https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/
+================================================================================
+
+If Daiwa is right, the biggest repricing risk is at the front end of the JGB curve. Two-year yields have the most room to rise as markets move from 60% odds toward a March hike. For the yen, the note is a reminder that BOJ hikes alone may not be enough. As long as the Fed is expected to keep raising rates, the US-Japan rate gap stays wide, and USD/JPY above 160 keeps the risk of verbal or actual intervention from Tokyo in play. Japanese banks typically benefit from a faster hiking path. Exporters remain supported by a weak yen until the BOJ's guidance turns more forceful.
+
+-
+
+With aDecember hike to 1.5% all but done, Daiwa argues the BOJ's resolve, strong corporate earnings and a weak yen point to 1.75% by March, sooner than markets are pricing.
+
+Summary:
+
+With a Bank of Japan rate hike in December now all but certain, the debate has moved on to what comes next, and Daiwa Securities economist Kenji Yamamoto thinks markets are underpricing it. In a note dated December 3, Yamamoto argues that the BOJ's next move, to 1.75%, could come as early as March 2027, a risk he says has grown since Governor Kazuo Ueda's speech on November 30.
+
+The December hike, from 1.25% to 1.50% at the December 17 to 18 meeting, is largely priced in. Beyond that, Daiwa estimates markets see only about a 60% chance of a move to 1.75% by March and roughly 85% by April. That leaves room, in Daiwa's view, for Japanese short-term rates to price in more of an early hike.
+
+Stocks and spending are not stopping the BOJ
+
+The case rests on Ueda's response to two obvious weak spots: falling stock prices and soft consumer spending. On stocks, Daiwa notes that the BOJ still judges financial conditions to be accommodative overall, and points out that the bank raised rates in both June and September this year despite a sharp market drop over the summer. The current pullback, Daiwa argues, looks more like a healthy correction after a rapid rally than a reason to pause.
+
+On consumption, the key detail is how Ueda explained the weakness. He attributed it to high prices eroding real incomes, not to the effect of higher interest rates. That matters. If inflation is what is squeezing households, delaying rate hikes would not restore their spending power. Containing inflation would. Ueda also said that while inflation expectations have not "caught fire," he is wary of upside price pressures feeding into expectations and underlying inflation.
+
+Strong earnings back the BOJ's view
+
+Corporate data support the BOJ's confidence. Ordinary profits across all industries rose 12% from a year earlier in the July to September quarter, the eighth straight quarter of growth, even though they dipped from the previous quarter. Capital investment rose 2.2% on the quarter for a second straight increase. Manufacturing profits jumped about 46% from a year earlier, with information and communication electronics up more than 365%, driven by demand tied to AI and data centres. Globally, Daiwa points out that output of capital goods in the November manufacturing PMI reached its highest level since May 2021, with new orders also climbing.
+
+The yen problem
+
+The other pressure point is the currency. Strong US data, including a November ISM manufacturing reading of 55.4 and job openings of about 7.7 million in October, have pushed up expectations for Federal Reserve hikes. Markets have nearly fully priced a December Fed hike and around 46 basis points of tightening through January, implying a high chance of back-to-back moves. That sent the dollar up and briefly pushed the yen beyond 161 per dollar.
+
+Daiwa's point is that a single BOJ hike will do little to narrow the gap with US rates if the Fed keeps going. A prolonged period of yen weakness would push up import prices and further delay the recovery in real incomes, the very problem Ueda has identified as holding back consumption. That makes it harder for the BOJ to wait long between moves.
+
+What to watch
+
+If corporate earnings and investment stay firm, earlier hikes show no clear sign of hurting the economy, and yen-driven inflation risks persist, Daiwa sees less need for a long pause after December. The questions for markets are how quickly pricing for a March move catches up, and whether the BOJ will go beyond 1.75%. Key signals will come from Ueda's press conference after the December meeting and from the Fed decision this week, which will shape the US-Japan rate gap and the yen.
+
+-
+
+
+================================================================================
+TITRE : The central bank bonanza returns to town this week
+DATE  : 07-12-2026 05:11 UTC
+URL   : https://investinglive.com/central-banks/the-central-bank-bonanza-returns-to-town-this-week/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+

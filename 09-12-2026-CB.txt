@@ -1,0 +1,230 @@
+================================================================================
+TITRE : FOMC preview: The Fed is about to hike again but eyes are on the forecasts
+DATE  : 08-12-2026 20:34 UTC
+URL   : https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/
+================================================================================
+
+All 93 economists in the latest Reuters poll expect a 25 bps hike on Wednesday, and futures put it as a certainty. The question is what comes next, and that's where the hawks will try to make some noise despite another meeting where Warsh is unlikely to offer much guidance. They will do that via new dots, possible dissents, and commentary after the blackout ends.
+
+I don't see an edge in any of it. The market has run ahead of the Fed, so a hawkish surprise now has to beat a very hawkish market.
+
+The dots
+
+Including the 25 on Wednesday the Fed funds market prices in 85 bps of hiking by the end of 2027. That means two more next year and a good chance of a third. The Fed's previous dots had none after December, and the Street expects the new ones to show only one.
+
+Look to the dots and forecasts to lead to a market kneejerk reaction
+
+Fed funds rate median (previous SEP)
+
+Core PCE
+
+I don't tend to think the market takes the dots as seriously as the people talking on financial TV. They're changable and Warsh won't submit a dot, as in the past two SEP rounds. I'd give the dots less weight than usual but that's an out-of-consensus view.
+
+The inflation forecasts also look too optimistic. The Fed has projected that soft landing every year since 2021 so credibility is basically shot, which is what Warsh is fighting with his hawkish talk. What's less certain is whether he will follow through and potentiall over-tighten.
+
+The data
+
+October core CPI rose 0.3% m/m, which was Waller's threshold for 50 bps. Most of what came after was softer. PPI missed expectations, and November nonfarm payrolls fell 6k against an expected +90k, with 78k in downward revisions over the prior two months. Unemployment fell to 4.0%, but only because participation slipped. None of this stops a hike, but it weakens the case for a bigger move and for anything dramatically hawkish in the statement or commentary.
+
+Waller vs Warsh
+
+Waller has told the committee to either hike by 50 bps or toughen its message. He's offering to trade the bigger move for forward guidance from a chair who doesn't give it. Expect him to dissent, possibly with Cook and Logan. Hammack has said she prefers smaller, steadier moves, so I'd count her with the majority. These views are public and already priced.
+
+Warsh won't give ground. He'll stay data-dependent, make no commitments, point to the recent volatility in financial conditions, and say there's a range of views on how much tightening is enough. That's how a chair explains why one hike was enough this time. It doesn't sound like someone ready to push back against market pricing.
+
+Where I think the market moves is after Thursday's CPI as the dust settles. It's likely to drift lower owing to falling energy prices and that combined with the usual Santa Claus rally should give equity markets a positive finish to the year. The risk -- and it's a legitimate one -- is that the buying doesn't show up and it's a rush to the exits at year end. Something similar happened in 2018 in a episode that's been largely (and unfortunately) forgotten because of the snap rebound that followed.
+
+The FOMC hiked on December 19, 2018, signalled more hikes for 2019, and Powell said balance-sheet runoff was on "autopilot." Stocks sold off hard through the holidays. By January, Powell had switched to "patience," and the Fed stopped hiking.
+
+SPX Dec 2018:
+
+
+================================================================================
+TITRE : RBNZ set to hike to 3% today: three questions that will decide the kiwi's next move
+DATE  : 08-12-2026 21:11 UTC
+URL   : https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-today-three-questions-that-will-decide-the-kiwi-s-next-move/
+================================================================================
+
+With a hike around 85% priced, the move to 3% on its own offers the New Zealand dollar little support. The rate track sets the direction. If the track points clearly to 3.25% or higher and leaves February open, NZD/USD could get some relief after its slide through the 55 cent area. A flatter path, or a vote split that leans dovish, would risk a sell-the-fact drop and push front-end yields lower. AUD/NZD stays sensitive to any sign of RBNZ caution compared with the hiking RBA. Oil has fallen back towards the RBNZ's assumed level, which takes away one reason for the bank to sound more hawkish.
+
+---
+
+---
+
+Markets already expect the RBNZ to deliver the 3% cash rate it shied away from in October, so the kiwi's reaction depends on whether the new rate track supports the more hawkish path traders have priced for 2027.
+
+Summary:
+
+The Reserve Bank of New Zealand is widely expected to raise the Official Cash Rate by 25 basis points to 3% today, completing the move it signalled for most of the year and then sidestepped in October. The decision lands at 01:00 GMT (20:00 US Eastern on Tuesday), alongside a full Monetary Policy Statement and a refreshed OCR track, and it is that track rather than the hike itself that is likely to steer the New Zealand dollar.
+
+Markets go into the meeting with more than an 85% chance of a hike priced, according to ANZ's preview. That conviction follows a bruising October, when the Monetary Policy Committee held the cash rate at 2.75% on a 4-3 vote, wrong-footing both traders and economists. The committee framed the pause as a question of timing, saying tighter policy was still likely, and that guidance has kept December firmly in play.
+
+The case for moving now rests on inflation that remains well above the 1% to 3% target band. Annual CPI ran at 3.7% in the September quarter, slightly below the central bank's projection but still elevated, and the RBNZ itself expected inflation to climb further into year end. TD Securities pencils in fourth-quarter inflation of around 4.2%. A sliding currency adds to the pressure: the trade-weighted kiwi sits roughly 6% below the bank's assumption, which risks feeding more imported inflation into an economy already absorbing this year's oil shock.
+
+Against that, the labour market has softened, with unemployment rising to 5.7% against the bank's 5.5% forecast, wage growth is subdued and house prices are weaker than expected. Oil, at least, has eased back towards the level the bank assumed in September, removing one source of upside pressure.
+
+That mix explains why the vote could again be split. Westpac sees the committee's hawks and doves divided mainly over timing rather than direction, and expects the bank's projections to imply a further rise to at least 3.25% in 2027, with a February move left open if the data warrant. ANZ expects the track to point to one more 25 basis point hike in February or March, even though it believes the cash rate will reach 3.5% fairly quickly.
+
+TD Securities highlights the main risk for kiwi bulls. With medium-term inflation expectations anchored and wages muted, the bank's 2027 path could undershoot market pricing, which assigns around a 40% chance that the OCR ends next year at 3.75%. A hike paired with a cautious, conditional track could therefore play out as a dovish hike for the currency.
+
+The stakes are raised by the calendar. The next decision is not until 10 February, nine weeks away, so whatever the committee signals today will have to anchor expectations through the holiday period and into the fourth-quarter CPI release in late January.
+
+I'll have the Cina inflation preview posted separately.
+
+
+================================================================================
+TITRE : ING sees RBNZ hiking to 3% today but flags one risk for the kiwi: a timid 2027 rate path
+DATE  : 08-12-2026 22:00 UTC
+URL   : https://investinglive.com/central-banks/ing-sees-rbnz-hiking-to-3-today-but-flags-one-risk-for-the-kiwi-a-timid-2027-rate-path/
+================================================================================
+
+ING's call adds to the case for a "dovish hike". Markets are pricing about 80bp of tightening by September, so a rate track that tops out at 3.25% could knock NZD/USD and pull front-end yields lower. ING's expectation of a unanimous vote differs from local banks that see a possible split. That leaves the vote count itself as a source of surprise in either direction. For the Australian dollar, ING's view that the RBA and the Fed start cutting in the second half of 2027, while the RBNZ holds until mid-2028, points to a narrower AUD/NZD rate gap over time. Tech-stock sentiment remains the main short-term driver for both antipodean currencies.
+
+---
+
+---
+
+ING says today's hike to 3% is a formality, but a rate track that stops at 3.25% would fall short of the roughly 80bp of tightening markets have pencilled in, leaving the kiwi exposed to a dovish reaction.
+
+Summary:
+
+The Reserve Bank of New Zealand looks set to deliver a cautious hike today, with ING expecting the Official Cash Rate to rise 25 basis points to 3% but a new rate track that stops short of what markets are pricing, leaving the kiwi dollar exposed on the day.
+
+The decision is due at 01:00 GMT (20:00 US Eastern on Tuesday). With roughly 23 basis points of tightening already priced and economists unanimous in expecting a move, ING argues the hike itself is a formality. The market reaction should come from three other elements: the vote split, the policy guidance and the refreshed rate projections.
+
+On the vote, ING looks for a unanimous decision. Three of the seven committee members already backed a hike in October, and Governor Anna Breman, who voted to hold at that meeting, has since described a December move as "likely". The bank does not expect a major rewrite of the policy statement, and thinks the door to further tightening will stay open, although it notes that a weaker currency is about the only recent development pointing to a more hawkish inflation outlook.
+
+The rate track is where ING sees the main risk for kiwi bulls. Markets price around 45 basis points of tightening by March, 65 by June and 80 by September, a high bar for the projections to clear. September's track put rates between 3% and 3.25% in 2027, and ING expects the update to fully embed a move to 3.25% but nothing beyond it, which could trigger a modest dovish reaction. Part of the committee, including Breman, has signalled that worries about growth and jobs could outweigh inflation concerns, and ING sees little in recent data to change that, with unemployment up to 5.7% in the third quarter and inflation expectations steadying as energy prices eased.
+
+ING forecasts one final hike to 3.25% in March 2027 as inflation picks up early in the year, though it sees risks tilted towards more tightening than that. While it expects the US and Australia to begin cutting rates in the second half of 2027, it does not see the RBNZ easing until mid-2028.
+
+For the currency, ING says the decision is unlikely to change the trend, and that equities remain the bigger driver. Over the past six months, the kiwi has had the second-highest correlation with the Nasdaq among G10 currencies, behind only the Australian dollar. If risk sentiment settles, ING expects NZD/USD to bottom around 0.540 and recover towards 0.56 in the months ahead, with most of its conviction on a stronger kiwi resting on Federal Reserve cuts in the second half of 2027.
+
+
+================================================================================
+TITRE : RBNZ Governor Breman to miss hike-day media conference through illness, Silk steps in
+DATE  : 08-12-2026 23:01 UTC
+URL   : https://investinglive.com/central-banks/rbnz-governor-breman-to-miss-hike-day-media-conference-through-illness-silk-steps-in/
+================================================================================
+
+The change of presenter shouldn't change the decision or the projections, which the full committee agreed under Breman's chairing. The New Zealand dollar's reaction still depends on the vote split and the 2027 rate track. The one market angle is tone. If Silk answers questions on further tightening more firmly than Breman might have, front-end yields and NZD/USD could get some brief support. Traders should still weight the published track and statement well above anything said at the podium. WithChinese inflation data due 30 minutes later, AUD/NZD could see a noisy hour either way.
+
+---
+
+---
+
+Breman's illness changes who explains today's expected RBNZ hike, not what the committee decided, though markets will be listening for any extra edge in Assistant Governor Silk's answers on further tightening.
+
+Summary:
+
+Reserve Bank of New Zealand Governor Anna Breman will not attend today's post-decision media conference due to illness, the central bank said, with Assistant Governor Karen Silk leading the briefing in her place.
+
+According to Reuters, the RBNZ stressed in its statement that Breman was present for, and chaired, all of the Monetary Policy Committee's meetings. That matters for markets: the decision and the accompanying Monetary Policy Statement reflect a full committee process under the Governor, so her absence affects only the communication of the outcome, not the outcome itself.
+
+The decision lands at 2pm New Zealand time (01:00 GMT, 20:00 US Eastern on Tuesday), and a 25 basis point hike to 3% is widely expected, completing a move the bank signalled through much of the year before holding in a split vote in October. With the hike close to fully priced, the main market drivers are the vote split, the guidance in the statement and the updated rate track for 2027. Several local economists expect that track to point to one more increase early next year, while market pricing leans further.
+
+Silk's appearance adds a small twist to the communications. Westpac has characterised her as one of the committee's more hawkish members, while it places Breman among those more cautious about the pace of tightening. Silk will be presenting an agreed committee view, not a personal one, and the published statement and projections carry far more weight than tone at the podium. Even so, traders parsing her answers on the outlook for further hikes may listen closely for any shift in emphasis.
+
+Breman's absence is unlikely to move the New Zealand dollar on its own. The kiwi's reaction should rest on the decision, the vote and the rate track, with today's Chinese inflation data, due 30 minutes after the RBNZ announcement, adding a second event for Asia-Pacific currencies to absorb.
+
+Reserve Bank of New Zealand Governor Breman. Get well soon!
+
+
+================================================================================
+TITRE : Japan factory mood slips from 5-year high in Reuters Tankan, a warning for the BOJ survey
+DATE  : 08-12-2026 23:14 UTC
+URL   : https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/
+================================================================================
+
+The poll tilts slightly towards a cautious BOJ. Broad cost pressure and an expected slide in sentiment through March argue against rushing a third hike this year, which could weigh on front-end JGB yields and leave the yen vulnerable at the margin. Firm semiconductor demand still supports chipmakers and chip-equipment names in the Nikkei. Fuel and utility costs feature heavily in the complaints, so oil prices are a direct swing factor: a renewed rise in crude would deepen the margin squeeze facing Japanese manufacturers. Markets will treat today's figures as a preview, with the BOJ's own Tankan the bigger test.
+
+---
+
+Speaking of central banks, the spotlight is further south today:
+
+---
+
+Japanese factory confidence is coming off the boil rather than collapsing, and the Reuters poll suggests the BOJ's own Tankan will confirm a cooling firms had already flagged, as costs, not demand, take the shine off margins.
+
+Summary:
+
+Confidence among Japanese manufacturers eased in December from a five-year high, as rising costs began to bite into profit expectations, according to the monthly Reuters Tankan poll. The survey is closely watched as an early read on the Bank of Japan's own quarterly Tankan, due later this month.
+
+The manufacturers' index fell to +23 from +27 in November. Despite the drop, the reading remains historically elevated, supported by firm demand linked to semiconductors. Sentiment among non-manufacturers was unchanged at +35, matching November's level, which was the highest since June 2018.
+
+The weakness among manufacturers was broad-based, and the outlook darkened as well. Manufacturers expect their index to slip to +21 by March, while non-manufacturers see theirs dropping five points to +30. The picture points to strain in an economy that contracted in the third quarter and adds to the case for caution over how far the BOJ tightens policy.
+
+Cost pressure was the common thread. The transport machinery sector, which includes automakers, fell to zero from +13, with a respondent citing higher material and labour costs. Oil refining and ceramics dropped to +13 from +25, electronics slid to +29 from +39, and metal products and machinery fell nine points to +26. One manager in that group said utility bills, fuel and higher bank borrowing costs had pushed expenses beyond plan and squeezed profits. Chemicals were the exception, climbing to +40 from +33 on semiconductor demand. Among non-manufacturers, wholesalers jumped to +40 from +28, while retailers plunged 27 points to zero as changes to duty-free rules hurt sales.
+
+How it front runs the BOJ Tankan
+
+The Reuters poll is a much smaller survey than the central bank's. It covers around 500 large and mid-sized companies, with 217 responding this month, and was conducted between 25 November and 4 December. The BOJ Tankan surveys more than 9,000 firms of all sizes each quarter, and its headline is the index for large manufacturers. The two indexes are built the same way, by subtracting the share of pessimistic responses from optimistic ones, but their samples differ, so their levels are not directly comparable. What traders take from the Reuters poll is direction.
+
+On that score, today's figures line up with what companies told the BOJ three months ago. In the September Tankan, released on 1 October, the large manufacturers' index rose to +24, its highest since early 2018, but firms forecast a dip to +21 by December. Large non-manufacturers came in at +35 and expected to ease to +30. A cooling in the Reuters poll therefore points to the BOJ survey confirming the softening that firms had already pencilled in, rather than a sharp break.
+
+The timing matters for policy. The BOJ has raised its benchmark rate twice this year, in June and September, to 1.25%. The December Tankan lands shortly before its final policy meeting of the year, and evidence that rising costs are squeezing margins while domestic demand stays weak would support those on the board arguing for patience.
+
+The next Bank of Japan (BOJ) Tankan survey (December 2026 Survey) is scheduled for release on Monday 14 December at 08:50 Tokyo time, which is 23:50 GMT / 18:50 ET on Sunday 13 December
+
+
+================================================================================
+TITRE : PBOC is expected to set the USD/CNY reference rate at 6.6698 – Reuters estimate
+DATE  : 09-12-2026 00:29 UTC
+URL   : https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6698-reuters-estimate/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : NZD: RBNZ raises its cash rate target by 25bp to 3%, as expected
+DATE  : 09-12-2026 01:00 UTC
+URL   : https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/
+================================================================================
+
+The decision leans hawkish against the preview consensus, which worried the RBNZ might signal only a cautious path. A unanimous decision and a track with earlier hikes and a slightly higher peak should give the New Zealand dollar and front-end yields some support. Markets were already pricing around 80bp of tightening by September, so the size of any rally depends on how the new track compares. The line that the OCR won't necessarily rise at every meeting caps the hawkish read. Energy prices remain central: the RBNZ ties the inflation spike to fuel, so a further rise in oil from Gulf tensions would strengthen the case for more hikes. For AUD/NZD, the firmer RBNZ guidance trims some of the cross's upside.
+
+---
+
+The RBNZ delivered the hike it put off in October, this time with no dissent, and paired it with a rate track that tightens sooner and slightly further, though it was careful to say the next move won't automatically come at the next meeting.
+
+Summary:
+
+The Reserve Bank of New Zealand raised the Official Cash Rate by 25 basis points to 3% on Wednesday and signalled that more tightening is likely, with a new rate track showing earlier increases and a slightly higher peak than it projected in September.
+
+The decision was reached by consensus, a clear contrast with October, when the Monetary Policy Committee held the rate at 2.75% on a 4-3 vote. That outcome settles one of the key uncertainties heading into the meeting, with several local economists having flagged the risk of another split. It is the bank's third increase since the Middle East conflict disrupted global energy markets.
+
+Inflation remains the driver. Annual CPI ran at 3.7% in the September quarter, above the 1% to 3% target band, and the RBNZ now expects it to climb to 4.3% in the December quarter as higher refined fuel prices and a weaker currency feed through. Core measures sit around 3%, and the committee said the indirect effects of higher fuel costs are broadening. It expects inflation to return to the target band by mid-2027 and to near the 2% midpoint by the end of that year.
+
+The bank said the hike guards against the risk that higher near-term inflation becomes more persistent, and argued that gradual increases reduce the chance that a larger adjustment is needed later. It added that further increases are likely to be required, with the timing and extent depending on the medium-term inflation outlook. In a note of caution for anyone expecting a hike at every meeting, the committee stressed the rate would not necessarily rise each time.
+
+The committee also observed that 3% brings the cash rate to around the central estimate of the neutral rate, the level that neither stimulates nor restrains the economy, while noting that such estimates are highly uncertain.
+
+Members were divided on the balance of risks. Three saw inflation risks tilted to the upside, while four, including Governor Anna Breman, judged them broadly balanced. The economy is recovering unevenly, with export sectors and tourism benefiting from high commodity prices and a lower currency, while household spending remains subdued and the labour market weak. The trade-weighted New Zealand dollar has fallen about 5% since September, which the bank said supports exporters but adds to inflation pressure.
+
+Breman, who chaired all of the committee's meetings, is absent from the post-decision media conference due to illness, with Assistant Governor Karen Silk leading it in her place. Attention now turns to how the new rate track compares with market pricing, and to Chinese inflation data due 30 minutes after the decision. The RBNZ's next decision is on 10 February.
+
+---
+
+Background:
+
+and
+
+
+================================================================================
+TITRE : PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.6698)
+DATE  : 09-12-2026 01:17 UTC
+URL   : https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-6698/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+

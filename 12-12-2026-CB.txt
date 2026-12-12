@@ -1,0 +1,73 @@
+================================================================================
+TITRE : How have interest rate expectations changed after this week's events?
+DATE  : 11-12-2026 12:46 UTC
+URL   : https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-11/
+================================================================================
+
+Rate hikes by year-end
+
+2027: 48 bps
+
+2027: 54 bps
+
+2027: 70 bps
+
+(The 2027 pricing indicates the total amount of tigthening expected by the end of 2027, not how much is expected in 2027 alone)
+
+Rate cuts by year-end
+
+We haven't got major economic releases this week apart from the US CPI report, but we did get lots of central bank decisions:RBA
+
+The Reserve Bank of Australia kept its cash rate unchanged at 4.85%. The decision was unanimous and the accompanying statement maintained a hawkish tone, pointing out that inflation remains elevated and broadly based. Domestic capacity pressures and above-target labour cost growth continue to create upside risks. The RBA expects inflation to remain above 3% for most of 2027, returning to the top of its 2–3% target band only towards the end of the year.
+
+At the same time, the RBA acknowledged that restrictive financial conditions are weighing on domestic activity. Aggregate demand is expected to remain below trend, unemployment has risen more than anticipated, and the housing market has weakened significantly. Nevertheless, the central bank stressed that inflation has remained too high for too long and that monetary conditions will need to stay restrictive until price pressures are brought under control. The market pricing remained largely unchanged, with traders pricing in two rate cuts in 2027.
+
+RBNZThe Reserve Bank of New Zealand raised its Official Cash Rate by 25 bps to 3.00% as expected. Inflation reached 3.7% in the September quarter, above the Bank's 1–3% target range, and is expected to climb further to 4.3% in the December quarter before easing back within the target range by mid-2027. Higher energy costs are spreading into other goods and services, while the weaker New Zealand dollar is adding to imported inflation.
+
+The  hawkish signal was the RBNZ's guidance that further rate increases are likely to be required. Its updated projections showed the OCR reaching 3.42% by the end of 2027, up from the previous projection of 3.15%, showing a more aggressive tightening path. However, that was paired with a more dovish press conference as the RBNZ acknowledged that the economic recovery remains uneven, household spending is subdued and unemployment remains elevated. RBNZ's Chief Economist said that the central bank is not embarking on an aggressive tightening cycle and future decision will depend on the data. Moreover, Deputy Governor Silk added that the projected OCR path represents a forecast and not a firm commitment.
+
+BoC
+
+The Bank of Canada raised its overnight rate by 25 bps to 2.75%, bringing interest rates to the middle of its estimated neutral range. The decision to hike was due to stronger than expected domestic economy, with GDP expanding by 2.2% in the third quarter and domestic demand remaining solid. Employment also rebounded in November.
+
+Headline CPI reached 3.1% in October, while underlying inflation measures remained  stable below the 2% target. The dovish surprise was the BoC saying the latest increase removes the monetary policy stimulus the economy previously needed, dropping its earlier language pointing more explicitly towards further hikes. This suggests that policymakers believe the current rate may be sufficiently restrictive and closer to the end of its tightening cycle.
+
+FedThe Federal Reserve raised the federal funds target range by 25 bps to 4.00–4.25% as widely expected. The more significant development was the updated Dot Plot, which indicated that policymakers expect two additional rate increases in 2027, compared with just one expected by analysts. This was a relatively hawkish surprise for markets, although short-term interest rate futures were already fully pricing in two hikes in 2027.
+
+Fed Chair Warsh described economic activity as strong, supported by resilient domestic spending, robust capital investment and productivity growth. However, he acknowledged that inflation remains elevated, with the Fed projecting headline PCE inflation at 3.7% for 2026 and 2.4% for 2027. The median GDP growth projection was also revised to a relatively strong 2.5% for 2027, while unemployment is expected to edge slightly higher to 4.2%. Warsh also argued that financial conditions could not yet be characterised as tight.SNB
+
+The Swiss National Bank left its policy rate unchanged at 0% as expected, maintaining its cautious tone despite the recent increase in inflation. Annual CPI rose from 0.8% in August to 1.4% in November, partly reflecting higher energy prices but also price increases across tourism, food, clothing and consumer electronics. The SNB acknowledged initial signs of broader inflation pressures, although it stressed that medium-term inflationary pressure has increased only slightly.
+
+The SNB's updated forecasts project inflation averaging 0.9% in both 2027 and 2028, still comfortably within its definition of price stability. It also expects Swiss GDP growth of around 1.5% in 2027, with no major signs of overheating in the economy. Chairman Schlegel stressed that policymakers are monitoring potential second-round effects and will not hesitate to adjust policy if necessary. The SNB also reiterated its willingness to intervene in foreign exchange markets to ensure appropriate monetary conditions. Overall, the decision was relatively neutral.
+
+US CPI
+
+Lastly, we've got the US CPI report which showed headline and core inflation coming in line with expectations. As a result, interest rate expectations remained largely unchanged, even though we've got a slightly dovish repricing as  initial reaction.
+
+
+================================================================================
+TITRE : Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'
+DATE  : 11-12-2026 19:14 UTC
+URL   : https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : Fed’s Cook says at least two or three more rate hikes are in order
+DATE  : 11-12-2026 20:22 UTC
+URL   : https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+

@@ -1,0 +1,89 @@
+================================================================================
+TITRE : BoJ Tankan preview: three things to watch before Friday's expected hike to 1.5%
+DATE  : 13-12-2026 21:13 UTC
+URL   : https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/
+================================================================================
+
+A hike this week is close to fully priced, so the Tankan's market value lies in what it says about 2027. A strong headline with firm inflation expectations would back the case for a follow-up move by March and give the yen some modest support near 160 per dollar, a level where Tokyo has already been warning about currency weakness. A soft outlook index or signs of cost strain would favour a slower path, keeping the yen under pressure and adding to intervention risk. For Japanese stocks, a firm survey offers some support for exporters and chip names after Friday's sharp selloff. Longer-dated JGB yields tend to rise when markets expect more hikes. Elevated energy costs tied to the Iran war remain a profit drag for manufacturers, so oil sits in the background of any cost-strain story.
+
+---Japan's Tankan should confirm that big manufacturers are in good shape heading into an all-but-certain BoJ hike, but the outlook, cost and inflation-expectation details will shape how quickly the next one follows.
+
+Summary:
+
+The Bank of Japan's quarterly Tankan survey lands at 23:50 GMT on Sunday (18:50 US Eastern), the last major domestic data point before the central bank's two-day policy meeting ends on Friday. Expectations for the meeting itself are about as settled as they get: all 70 economists in a Reuters poll taken from 1 to 9 December expect a 25 basis point hike to 1.5%, a 31-year high and the third increase of 2026. That makes the Tankan less of a swing factor for this week and more of a guide to how quickly the BoJ moves after it.
+
+The consensus for the headline index, big manufacturers' sentiment, is +26, up from +24 in September, which was already the strongest reading since early 2018. Demand linked to artificial intelligence, semiconductors and data centres is expected to do most of the lifting.
+
+The monthly Reuters Tankan, which tracks the official survey, offers a useful cross-check. Its manufacturers' index read +22 in October and +27 in November, the best since August 2021, before slipping to +23 in December as firms flagged utility bills, fuel costs and higher borrowing rates eating into profits. Averaged across the quarter, the three readings sit around +24, well above the roughly +17 average of the July to September months, which supports an improvement in the BoJ survey. The December dip, though, is a reminder that momentum faded late in the quarter. Service-sector sentiment in the Reuters poll swung from +23 in October to +35 in November and held there in December, the strongest since mid-2018.
+
+For the BoJ, three parts of the report matter more than the headline. The first is the outlook index, where big manufacturers in September pencilled in a drop to +21; the consensus sees a forecast of +23 this time. The second is whether non-manufacturers, expected to hold at +35, show cost strain filtering through to the services economy. The third is firms' inflation expectations, which stood at 2.6% one year ahead in September. A firmer reading there would strengthen the case that price pressures are becoming entrenched, which is the BoJ's core argument for continuing to hike.
+
+The backdrop is not entirely comfortable. The economy contracted unexpectedly in the July to September quarter, the yen has been trading around 160 to 161 per dollar despite heavy official intervention this year, and Japanese stocks fell sharply on Friday as an AI-led tech selloff swept through Asia. Economists in the Reuters poll are split on what comes after December. Most see another hike to 1.75% by the end of March, but the prospect of dovish replacements for two hawkish board members next July clouds the outlook for later in 2027.
+
+Japan's October industrial production figures follow at 04:30 GMT (23:30 US Eastern), with a further 1.6% monthly fall expected. China's November new loans and M2 money supply data may also arrive during the session. The release has no fixed time and could slip later into the week.
+
+
+================================================================================
+TITRE : Fed's Kashkari says inflation is 'still way too high' after two hikes, more seen in 2027
+DATE  : 13-12-2026 22:37 UTC
+URL   : https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/
+================================================================================
+
+Kashkari's remarks back up the hawkish message from Wednesday's decision and the projections behind it. That leaves little room for markets to price an early end to the hiking cycle. The case is supportive for the US dollar and short-end Treasury yields. It's a headwind for gold, which has tended to fall in this environment as higher rates push up the cost of holding it. Against the yen, a Fed still leaning towards more hikes makes it harder for the Bank of Japan's expected move this week to narrow the rate gap, which keeps pressure on USD/JPY. His more measured comments on AI may give tech stocks some cover after last week's selloff, but they don't change the rates outlook.
+
+---
+
+Hawkish Fed:
+
+---
+
+Fresh from its second rate hike of the year, the Fed is giving no hint of a pause, with Kashkari stressing that inflation remains far too high and the job is unfinished.
+
+Summary:
+
+The Federal Reserve's hawkish message carried into the weekend. Minneapolis Fed President Neel Kashkari stressed that the fight against inflation is not over, just days after policymakers raised interest rates for the second time this year.
+
+Speaking on CBS's Face the Nation on Sunday, Kashkari said inflation remains "way too high." He said Americans dislike rising prices and are bearing the cost, and that Fed officials intend to do the job required of them. His comments put him firmly among the policymakers who favour keeping pressure on prices rather than signalling a pause.
+
+The Fed lifted borrowing costs on Wednesday as inflation continues to run above its 2% target, where it has stayed for close to six years. Most policymakers expect at least two more rate increases next year, pointing to a tightening cycle that still has some way to go.
+
+Kashkari has been one of the earlier voices pushing for higher rates. In July he dissented from the Fed's decision to hold rates steady, preferring an increase. That move came at the September meeting. In his view, the fact that both the September and December hikes were unanimous shows how committed the committee is to bringing back price stability.
+
+The interview also touched on artificial intelligence, a theme weighing heavily on equity markets. Kashkari said some AI spending could turn out to be misplaced in the near term. But he argued the technology is already delivering real gains for businesses, which suggests the investment boom rests on more than speculation.
+
+For markets, the takeaway is consistency. Kashkari is the latest Fed official to signal that Wednesday's hike was not the last word, and with officials' projections pointing to more tightening, the bar for any shift towards a pause looks high. Upcoming inflation data will be the main test of whether that hawkish stance holds into the new year.
+
+
+================================================================================
+TITRE : Goldman's Mitchell backs the 5-year Treasury: Fed hikes are priced, late-2027 cuts aren't
+DATE  : 13-12-2026 23:49 UTC
+URL   : https://investinglive.com/central-banks/goldman-s-mitchell-backs-the-5-year-treasury-fed-hikes-are-priced-late-2027-cuts-aren-t/
+================================================================================
+
+Mitchell's view challenges the market's one-way pricing of Fed policy. If he's right that the next phase is cuts rather than more hikes, intermediate Treasuries are where that would show first. Five-year yields would likely fall faster than very short-term rates as the market starts pricing easing in the second half of 2027. For the dollar, which he says has been lifted by a hawkish Fed, strong data and widening yield gaps, any shift toward cuts would remove one of its main supports. That would also be good news for gold, since a return to Fed cuts is the trigger in State Street's bull case. The main risk to his view is oil. His call that inflation will ease rests on this spring's Middle East energy spike dropping out of the annual numbers. A fresh oil surge, for example from renewed trouble in the Strait of Hormuz, would reset that clock and keep the Fed hiking for longer.
+
+---
+
+Weeeknd:
+
+---
+
+Goldman's head of Treasury trading thinks markets have fully priced the Fed's remaining hikes but not the cuts he expects to follow, and the 5-year note is his preferred way to play that gap.
+
+Summary:
+
+The Federal Reserve's coming rate hikes are already in the price, but the cuts that could follow are not. That's the view of Mike Mitchell, who runs the US Treasuries and inflation trading desks in Goldman Sachs' FICC and Equities business, and it's why he favours the 5-year Treasury note right now.
+
+Speaking on Goldman Sachs' The Markets podcast, recorded the day after last week's Fed hike, Mitchell said the decision itself mattered less than what it revealed about the path ahead. Officials' projections showed a tight cluster: every policymaker but one pencilled in at least two hikes for 2027, and none saw more than three as appropriate. With markets already priced for that, he said the reaction was modest, and he saw no sign investors fear the Fed will overtighten into a slowdown.
+
+Mitchell also played down last week's slightly hotter-than-expected consumer price report, saying it was less strong beneath the surface than the headline suggested. He expects the next inflation reading to be a little softer, allowing the Fed to skip its January meeting. He thinks officials would prefer that, since they don't have so much tightening left that they need to rush.
+
+The bigger picture is where his view stands out. He argues that today's inflation overshoot is mainly the result of one-off jumps in prices: the surge in oil and other energy costs when the Middle East conflict escalated in the spring, and the peak impact of tariffs around the same time. Once those events are more than a year in the past, they should stop lifting annual inflation, which creates natural downward pressure as 2027 goes on. By late next year, he expects the Fed's debate to have shifted from hikes to whether it can reverse some of the recent tightening, and he believes it will be able to.
+
+That is the logic behind the trade. Mitchell does not expect the fed funds rate to average as much as current 5-year yields over the next five years, which makes the note good value. He also sees an insurance benefit, because Treasuries tend to outperform when markets start doubting the growth outlook, making them a potential hedge for equity holders.
+
+On longer-dated bonds, he said the relatively high 10-year yield reflects several factors, including energy prices, firmer inflation, a more hawkish Fed and a higher term premium driven by heavy government and corporate borrowing. But his main reading is that investors believe the economy can withstand higher rates, not that they fear inflation, with inflation-protected bond markets still pricing inflation close to target over long horizons. He described the US fiscal picture as a lasting but stable factor rather than a fresh driver, and said dollar strength reflects a hawkish Fed, solid data and wider yield gaps with other markets.
+
+Looking to year end, Mitchell said he is watching producer and consumer price data, along with AI capital spending plans and earnings across the AI supply chain, which he sees as the main driver of growth expectations.
+
+

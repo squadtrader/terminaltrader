@@ -206,3 +206,128 @@ Advisory warning: investingLive is not an investment advisor, investingLive prov
 Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
 
 
+================================================================================
+TITRE : BoE preview: surprise hold remains a risk, with markets focusing on vote split and guidance
+DATE  : 17-12-2026 10:44 UTC
+URL   : https://investinglive.com/central-banks/boe-preview-surprise-hold-remains-a-risk-with-markets-focusing-on-vote-split-and-guidance/
+================================================================================
+
+The Bank of England is widely expected to raise the Bank Rate by 25 bps to 4.25%, marking the second consecutive increase. However, the decision is far from certain, with weaker than expected economic data making the case for another consecutive hike increasingly difficult. The latest Reuters economist survey showed 34 of 60 economists favouring an increase, while traders are pricing roughly 80% probability of a hike today and high chances of another hike in 2027.
+
+November CPI remained at 3.6%, below the 3.7% forecast, while services inflation eased to 3.7%. Meanwhile, unemployment increased to 4.7%, wage growth slowed to 3.4%, and December business activity nearly stagnated, with the composite PMI falling to 50.5. Although inflation remains well above the BoE's 2% target, the combination of softer price pressures, weakening labour market and slowdown in economic activity could force policymakers to favour a more cautious approach.
+
+The rate decision for the markets is largely priced in, so barring a surprise hold, the focus will be on the vote split and the accompanying guidance. The consensus is for either a 5–4 or 6–3 majority in favour of a hike. A narrower majority would highlight the growing division within the MPC and potentially signal to the market that the tightening cycle is approaching its end.
+
+The main question is whether policymakers retain a tightening bias or suggest that December's increase could be the last. A more hawkish stance would likely emphasise persistent inflation, wage pressures and the risk of second-round effects, leaving the door open to further increases. On the other hand, greater concern about weakening economic activity, softening labour market conditions and easing underlying inflation pressures could indicate that the BoE is becoming more cautious.
+
+This meeting will not be accompanied by a  press conference, so the vote split, MPC statement and meeting minutes will provide the main clues about the central bank's bias.
+
+An unchanged decision at 4.00% would  be the biggest surprise, given that markets are pricing an 80% chance of a rate hike. Such an outcome could push UK yields lower and weigh on the British pound, although it might also support the FTSE 100.
+
+Nevertheless, even an expected 25 bps increase could disappoint the hawks if it's accompanied by a narrow 5–4 vote and cautious guidance. In that scenario, markets could interpret the decision as a divided committee delivering what might be its final hike of the cycle. On the other hand, a more decisive majority, combined with continued concerns about persistent inflation, could push front-end yields higher and support the British pound, while weighing on equities.
+
+My base case is a 25 bps hike to 4.25%, probably accompanied by a narrow 5–4 or 6–3 vote and relatively cautious, non-committal guidance. With the rate increase already priced in, I would pay  more attention to the vote split and the language surrounding future tightening than to the decision itself. The biggest risk for the British pound is a surprise hold, with a dovish hike coming as close second.
+
+
+================================================================================
+TITRE : ECB preview: A rate hike is fully priced in, but will Lagarde signal another one in March?
+DATE  : 17-12-2026 11:51 UTC
+URL   : https://investinglive.com/central-banks/ecb-preview-a-rate-hike-is-fully-priced-in-but-will-lagarde-signal-another-one-in-march/
+================================================================================
+
+The ECB is widely expected to raise interest rates by 25 bps today, bringing the deposit rate from 2.50% to 2.75%. All 73 economists surveyed by Reuters expect a hike, with financial markets having fully priced in the move too. This would mark the third rate hike of the year as the energy shock stemming from the Iran war continued to put upward pressure on inflation.
+
+The latest Eurozone inflation data showed headline CPI easing to 3.7% in November from 4.0% in October, while core inflation fell to 2.4% from 2.6%, pointing to more contained inflationary pressures. The main concern for the ECB remains the potential second-round effects of higher energy prices through increased wage demands and higher corporate selling prices in early 2027. Moreover, the depreciation of the euro adds further upside risks to inflation through higher import costs.
+
+On the other hand, economic momentum has been deteriorating, with the latest flash PMIs showing a marked slowdown in economic activity, while recent wage agreements have been relatively encouraging.
+
+With today's rate hike a done deal, the focus will be on the updated economic projections, the statement and Lagarde’s press conference. The ECB is expected to revise its 2027 inflation forecast higher from the 2.5% projected in September, reflecting higher energy prices and a weaker euro. The more interesting figures will be the 2028 inflation projection, which previously stood at 2.1%. Inflation converging towards the 2% target over the medium term would strengthen the case for a more cautious approach to further tightening.
+
+In terms of forward guidance, the ECB is expected to maintain its meeting-by-meeting, data-dependent approach, leaving the door open to another rate hike without committing to it. One thing to watch closely is whether Lagarde repeats her October comment that the “direction of travel is clear”, which was interpreted as a signal that further tightening was likely. Repeating that language today would reaffirm a hawkish bias.
+
+Markets are currently pricing in around a 70% probability of another 25 bps hike in March, which would bring the deposit rate to 3%. If Lagarde maintains a hawkish stance, expressing concerns about persistent inflationary pressures and signalling that further tightening remains likely, we could see markets fully pricing in a March hike, providing some support for the euro.
+
+On the other hand, if she places greater emphasis on weakening economic activity, subdued wage growth and limited evidence of second-round effects, we could see a dovish repricing in interest rate expectations weighing on the single currency. Given the current market pricing, the bigger risk for the euro could be a dovish surprise, especially if Lagarde gives the impression that today's rate hike might be the last of the cycle.
+
+
+================================================================================
+TITRE : BOE surprises in holding bank rate unchanged at 4.00% in December decision amid 4-5 vote split
+DATE  : 17-12-2026 12:00 UTC
+URL   : https://investinglive.com/central-banks/boe-surprises-in-holding-bank-rate-unchanged-at-4-00-in-december-decision-amid-4-5-vote-split/
+================================================================================
+
+Welp, that was as close of a decision as it could be. Fine margins, really. But for markets, that is enough to make all the difference when it comes to how things play out in the end.
+
+Bailey was the the one to tip the scales once again, with the others on either side of the more dovish and hawkish camp sticking to their guns. This time around though, he opted to stay with the hold camp instead. However, the message is still that there could be a case for a follow-up move in February but that is not a given yet.
+
+Among the majority who voted for a hold, Breeden said that "a further increase as soon as February is possible" while Dhingra noted that "by February, there should be a clearer picture of how price and pay setting are evolving".
+
+As such, if you really want to push it, you can say that the decision today is more about patience rather than a change in policy direction.
+
+One can argue that perhaps sanity prevailed this time around, but only time will tell whether this would be the right decision on the part of the BOE. As seen this week, there have been softer economic data working through the pipelines. However, that is still no guarantee that inflationary pressures will get back to the desired level that policymakers want it to be just yet.
+
+There is some good news at least that energy prices have come off the boil but the Middle East conflict is far from over. As such, geopolitical tensions will still be a major wildcard for central banks heading into next year.
+
+In any case, the decision today can still be characterised as a surprise given what markets had been pricing in beforehand. Traders had priced in roughly 84% odds of a 25 bps rate hike today with around 53 bps of rate hikes through June 2027.
+
+The unwinding of the former is dragging down the pound, with GBP/USD falling to 1.2720-30 levels now from around 1.2783 before the decision. Meanwhile, EUR/GBP is also pushing up from around 0.8370 just before the announcement to 0.8395 currently.
+
+But looking at the broader market pricing, we're only seeing a slight easing for what traders are seeing through June 2027 - now falling to around 43 bps of rate hikes. That is understandable as policymakers are still keeping the door open for another move in February as a potential delayed hike to what was supposed to be one today - at least for now.
+
+To put it more simply, traders are largely reassessing when the BOE will raise rates again rather than whether it will. And that's still an important thing to be wary about, as the distinction in itself may limit any sharper pullbacks in the pound.
+
+Moving forward, the next batch of UK inflation and wages data will be extremely crucial in determining whether the decision today was merely a postponement of the next rate hike.
+
+
+================================================================================
+TITRE : Fed’s Hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow
+DATE  : 17-12-2026 13:05 UTC
+URL   : https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected
+DATE  : 17-12-2026 13:15 UTC
+URL   : https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : Fed's Goolsbee:  Inflation drivers shifting from supply shocks to demand overheating
+DATE  : 17-12-2026 13:51 UTC
+URL   : https://investinglive.com/central-banks/fed-s-goolsbee-inflation-drivers-shifting-from-supply-shocks-to-demand-overheating/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : ECB's Lagarde: Inflation to remain somewhat above target in 2028
+DATE  : 17-12-2026 14:01 UTC
+URL   : https://investinglive.com/central-banks/ecb-s-lagarde-inflation-to-remain-somewhat-above-target-in-2028/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+

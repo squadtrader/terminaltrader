@@ -1,0 +1,74 @@
+================================================================================
+TITRE : Economic calendar in Asia December 18, 2026 - Bank of Japan rate hike expected
+DATE  : 17-12-2026 21:13 UTC
+URL   : https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/
+================================================================================
+
+USD/JPY goes into the day around 161.50, with traders alert to possible intervention threats. An expected hike on its own may do little for the yen. A broad upside surprise in inflation, followed by firm guidance from Ueda, would be the more supportive mix for the currency and could push short-dated Japanese government bond yields higher. A soft underlying reading and a cautious governor could see the yen sold even if rates rise. Oil remains a key influence: Japan imports most of its energy, so any Iran war-driven rise in crude feeds into inflation while also weighing on the trade balance and the yen. Nikkei exporters tend to prefer a weaker currency, while higher yields generally help banks.
+
+Japan's inflation data probably arrives too late to change the BoJ's mind today, but right on time to shape the argument over what comes next.
+
+Summary:
+
+Japan's November inflation figures land only hours before the Bank of Japan announces its final policy decision of 2026, and core inflation is expected to show its fastest pace in a year. The numbers are unlikely to change today's outcome. They could matter a good deal more for what the BoJ does next.
+
+The BoJ decision: no set time, then Ueda
+
+TheBoJ is widely expected to raise its policy rate by 25 basis pointsto 1.50% from 1.25%, which would be its third increase of 2026. There is no fixed time for the announcement. It usually arrives around midday in Tokyo, roughly between 02:30 and 03:30 GMT on Friday (21:30 to 22:30 US Eastern on Thursday), though it can run later. Governor Kazuo Ueda's press conference follows at 06:30 GMT (01:30 US Eastern). With a hike so well flagged, the vote split, the wording on financial conditions and Ueda's guidance on the pace of further increases are likely to count for more than the move itself.
+
+Inflation data comes first
+
+The national consumer price index is due first, at 23:30 GMT on Thursday (18:30 US Eastern). Core CPI, which excludes fresh food but includes energy, is expected to rise 2.6% from a year earlier, up from 2.2% in October. That would be a third straight month above the BoJ's 2% target. Economists polled by Reuters point to a weak yen and higher energy costs. Headline inflation was 2.3% in October.
+
+Much of this is probably already built into the decision. The board has had plenty of notice: Tokyo's figures, an early guide to the national trend, showed core inflation at 2.9% in November, a 16-month high. Ueda also signalled in late November that a hike was firmly on the table, saying the bank needed to stop inflation overshooting its target. It would probably take a very large surprise to alter the result at this late stage.
+
+What could matter for the next move
+
+The more useful number for the path ahead may be the one that gets less attention. The measure excluding both fresh food and energy slowed to 2.2% in October from 2.4%, even as core inflation rose. Tokyo's equivalent also eased in November, to 2.5% from 2.6%. Together they suggest energy, including the end of household utility subsidies, has been doing much of the lifting. Retail traders should check which measure a headline refers to, because the two can point in different directions.
+
+A rise in both measures would suggest price pressure is spreading beyond fuel bills, strengthening the case for another hike in early 2027. A jump in core alongside a softer underlying reading would give the BoJ more room to wait. Goldman Sachs expects core inflation to pick up from the end of this year, potentially justifying further hikes in March and June 2027. Reuters has reported, citing sources, that the bank is wary of raising rates at consecutive meetings.
+
+For traders, that makes today a three-part event: the inflation data, the decision, then Ueda. The first may not move the second, but it could well shape the questions put to the governor in the third.
+
+
+================================================================================
+TITRE : UBS sees two more Fed hikes but says 10-year Treasury yield has probably peaked
+DATE  : 17-12-2026 21:42 UTC
+URL   : https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/
+================================================================================
+
+A 10-year yield that holds below 5% would ease one of the main pressures on equity valuations, especially for growth and AI stocks, and remove some support for the US dollar. A clean break higher would do the reverse, and would also be a headwind for gold, which pays no income. USD/JPY is particularly sensitive because the gap between US and Japanese yields has helped keep the yen weak. Oil is the wildcard: another Iran war-driven jump in crude would feed inflation worries and could lift long-term yields whatever the Fed does.
+
+---
+
+Earlier:
+
+---
+
+UBS thinks the Fed has further to climb but the bond market has already done the hard part, a call that gets its first real test at 5%.
+
+Summary:
+
+UBS expects the Federal Reserve to raise interest rates twice more by March, yet it still thinks bonds look attractive. The bank's argument is that the 10-year US Treasury yield has probably already peaked, and that investors can earn a reasonable return even if yields barely fall.
+
+That view is being tested straight away. The 10-year yield rose to just under 5% on Thursday, right at the top of the 4.5% to 5% range where UBS expects it to settle. It remains below the highs above 5.3% reached around the start of October.
+
+Why Fed hikes may not push long-term yields higher
+
+Bond prices fall when yields rise, so more Fed hikes sound like bad news for bondholders. The link is strongest for short-term debt, which follows the Fed's policy rate closely. Longer-term yields also reflect where investors think growth and inflation are heading over many years. If hikes are expected to slow the economy, long-term yields can hold steady or fall while the Fed is still tightening.
+
+That is essentially the UBS case. It expects quarter-point increases in January and March, which would take the Fed's target range to 4.50% to 4.75%. It says financial conditions have already tightened and expects the lift from government stimulus and AI investment to fade in 2027.
+
+How a 5% yield cushions losses
+
+The second part of the argument is income. A simple example shows how it works. Take a 10-year bond bought at face value with a 5% yield and held for a year. If yields do not move, the return is about 5%. If yields fall by half a percentage point, the bond's price rises and the total return is roughly 8.7%. If yields rise by the same amount, the price falls, but the income still leaves a small gain of about 1.5%. The cushion has limits: a rise of around 0.7 percentage points would wipe out the year's income. These are illustrations, not forecasts, and they ignore tax and costs.
+
+UBS expects most types of bonds to deliver mid- to high-single-digit returns over the next 12 months. It prefers maturities of about two to 10 years, with selective holdings of emerging market and high-yield debt, which carry more credit risk. It also suggests that investors whose share holdings have grown beyond their long-term targets consider moving some money into bonds, although it still expects equities to rise.
+
+What would prove UBS wrong
+
+The main risk is inflation. UBS says core PCE, the Fed's preferred measure of underlying price pressure, may have picked up to 3.4% in November, well above the 2% target. New York Fed President John Williams said this week that further tightening would probably be appropriate next year. UBS itself moved to two hikes from one only last week, and it accepts there could be more.
+
+The 5% level is therefore a useful marker. If the 10-year yield holds around there or drifts lower, the UBS view stays intact. A sustained move higher, particularly on hot inflation data or another jump in oil, would suggest the peak was called too early.
+
+

@@ -24,3 +24,155 @@ Advisory warning: investingLive is not an investment advisor, investingLive prov
 Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
 
 
+================================================================================
+TITRE : China holds lending rates for 19th month, but the overnight rate is now the one to watch
+DATE  : 21-12-2026 01:30 UTC
+URL   : https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/
+================================================================================
+
+The hold was fully expected and had little direct effect on markets. For traders, the more important gauge is now the PBOC's 1.25% overnight rate and the interbank DR001 rate it targets, since any easing is likely to show up there before it reaches the LPR. With the Fed tightening, a Chinese rate cut would widen the yield gap and pressure the yuan, which Beijing says it wants to see rise in an orderly way. That leaves fiscal spending and state share buying to do the heavy lifting for equities and property.
+
+---
+
+Earlier:
+
+---
+
+China's lending benchmarks have not moved for 19 months, but the real policy lever is now the PBOC's new overnight rate, and with the Fed hiking and the yuan in focus, Beijing is leaving it alone and leaning on fiscal support instead.
+
+Summary:
+
+China left its benchmark lending rates unchanged on Monday for the 19th month in a row, as expected. The one-year loan prime rate (LPR) stayed at 3.00% and the five-year LPR at 3.50%, with all 26 market participants in a Reuters survey last week predicting no change. The rates were published at 01:00 GMT (20:00 ET on Sunday). The hold is less telling than it once was, though, because the real signal on Chinese monetary policy now comes from a different rate.
+
+What is the loan prime rate?
+
+The LPR is China's main reference rate for bank lending. Each month, 20 designated commercial banks submit the rates they would charge their most creditworthy customers, and the People's Bank of China (PBOC) calculates the benchmark from those quotes. Banks then price most loans as a spread above or below it.
+
+There are two versions. The one-year LPR underpins most new and outstanding loans to businesses and households. The five-year LPR is the reference for mortgages, which makes it the key rate for China's property market.
+
+Where the policy signal comes from now
+
+The LPR is the rate borrowers pay, but it is not the rate the PBOC uses to steer the economy. That job belongs to the central bank's main policy rate, and on 2 November the PBOC switched that anchor from the seven-day reverse repo rate to a new overnight reverse repo rate, set at 1.25%. It now runs overnight operations every working day, bringing its framework closer to the Federal Reserve's and other major central banks, which also target overnight rates.
+
+The overnight rate sits below the seven-day rate of 1.40%, but the PBOC presented the switch as a technical change to improve control over short-term funding costs, not as a rate cut. The LPR's 3.00% hold in November and December fits that message. For traders, the overnight rate and the interbank overnight repo rate it targets, known as DR001, are now the numbers to watch. The LPR tends to follow policy changes rather than lead them.
+
+Why no cut?
+
+Beijing has repeatedly promised "moderately loose" monetary policy, including interest rate cuts, and the economy could use the help. Chinese stocks are in a bear market and officials are leaning on state-backed funds to steady prices.
+
+Several constraints are in play. Chinese banks' profit margins on lending are already thin, and lower rates would squeeze them further. The PBOC has also tended to prefer other tools, such as cutting the amount of cash banks must hold in reserve or offering targeted cheap loans.
+
+The currency matters too. The US Federal Reserve raised rates on December 9, widening the gap between US and Chinese interest rates. Cutting Chinese rates now would widen it further and could weigh on the yuan, just as a senior Chinese policymaker said on Monday that an orderly yuan appreciation would benefit the economy.
+
+What to watch
+
+A cut to the 1.25% overnight rate would be the clearest sign of monetary easing, and it would likely feed through to the LPR at a later fixing. A cut to bank reserve requirements would signal easing through other channels. Any move in the five-year LPR on its own would be aimed squarely at the housing market. Until then, Beijing appears to be relying on fiscal spending, which officials have said will be more proactive in 2027, and on state buying of shares rather than cheaper money.
+
+
+================================================================================
+TITRE : BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June
+DATE  : 21-12-2026 02:32 UTC
+URL   : https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/
+================================================================================
+
+A steady quarterly BOJ path gives the yen limited near-term support, because the Fed is also tightening and the rate gap stays wide. Ruling out January removes one potential yen catalyst, which leaves USD/JPY sensitive to US data and to any warnings from Tokyo about currency moves. Higher Japanese rates keep upward pressure on JGB yields, particularly at the short end. A faster-than-expected yen slide is the main risk that could bring the next hike forward.
+
+---
+
+Friday was rate hike day:
+
+---
+
+The BOJ has settled into a hike-a-quarter rhythm, and Goldman expects it to hold that beat into 2027, though with the Fed tightening too, steady steps may not be enough to rescue the yen.
+
+Summary:
+
+The Bank of Japan's quarterly pattern of rate hikes looks set to continue into 2027, with Goldman Sachs now expecting the next increase in March and another in June. That would take the policy rate to 1.75% in March and 2% by mid-year, levels Japan has not seen since the mid-1990s.
+
+Goldman Sachs economist Tomohiro Ota said the message from Governor Kazuo Ueda's press conference after Friday's hike was that the BOJ intends to keep raising rates until underlying inflation is anchored around its 2% target. The bank raised its policy rate by a quarter point to 1.5% on Friday, its highest level since 1995, in a 7-2 vote. The new rate takes effect on Monday.
+
+The timing in Goldman's forecast fits a clear rhythm. The BOJ raised rates in June, September and now December, roughly one move a quarter, after lifting them to 0.75% in December 2025. A March hike, followed by June, would extend that pattern for another two quarters.
+
+Goldman sees little chance of a move at the January meeting. Ota said the conditions for back-to-back increases remain demanding, so the BOJ is more likely to wait and assess data, including early signs from the spring wage talks, before acting again. That contrasts with the US, where markets expect the Federal Reserve's next hike as soon as January.
+
+Ueda himself declined to say when the next move would come, telling reporters the board will judge economic, price and financial conditions at each meeting. Two board members, Toichiro Asada and Ayano Sato, voted against Friday's hike, preferring to pause and study the effects of earlier increases. Their dissent is a reminder that support for a steady pace is not unanimous.
+
+The yen is the complicating factor. Despite a 31-year high in Japanese rates, the dollar rose back above 161 yen during Ueda's press conference, as the gap with US rates remains wide while the Fed is also tightening. A predictable, quarterly BOJ path may do little to narrow that gap quickly, which keeps the risk of Japanese currency intervention in play if the yen weakens much further.
+
+For markets, the key signposts are the outcome of spring wage negotiations, the pace of inflation and the yen. A sharper slide in the currency could pull the next hike forward, while signs that higher rates are hurting growth would strengthen the case of the board members who want to pause.
+
+
+================================================================================
+TITRE : RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing
+DATE  : 21-12-2026 02:58 UTC
+URL   : https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/
+================================================================================
+
+Earlier-cut talk from a prominent economist adds to a gradual repricing of the RBA path away from further hikes, which is mildly negative for the Australian dollar and supportive of front-end Australian bonds. The bar to a cut as early as May is high while credit growth stays strong and inflation remains above target. Tuesday's December minutes are the next test of whether the board is warming to easing or still guarding against more inflation. Lower oil prices are a key support for the dovish case, so any renewed spike in crude would quickly undercut it.
+
+---
+
+Australia's rate debate has flipped from one more hike to how soon the first cut comes, with PwC's chief economist seeing a slow grind in 2027 and cheaper oil and cyber disruption as reasons the RBA could move early.
+
+Summary:
+
+The Reserve Bank of Australia's next move is more likely to be a rate cut than another hike, and it could come sooner than many expect, according to PwC Australia chief economist Amy Lomas. Speaking in aninterview with ausbiz, Lomas said she had dropped her view that the RBA might raise rates again early next year, and now expects an extended pause followed by an easing cycle.
+
+The shift reflects a run of weaker data. Unemployment has risen substantially over the past year, although it held steady at around 4.8% to 4.9% between October and November. Consumer confidence and business conditions have kept falling, and new orders for both goods and services have dropped sharply in recent surveys. Lomas expects 2027 to bring a prolonged period of slow growth rather than a deep downturn, saying the evidence does not yet point to a significant recession, even though some forecasters are flagging the risk of a mild one.
+
+The RBA left its cash rate at 4.85%, the highest since 2008, at its December meeting after five increases this year. Lomas said most economists now expect the first cut somewhere between the middle and the second half of 2027, but that the timing is moving forward, with some forecasts now as early as May.
+
+Inflation remains the deciding factor, and the oil price is central to that. With crude well below $100 a barrel, pressure has eased on construction input costs and on transport and fuel, two areas that had pushed inflation higher. Lomas said keeping oil lower, along with progress toward ending the conflict in the Middle East, is what needs to go right for the RBA to start easing.
+
+She also flagged a less obvious risk. The recent wave of cyberattacks on Australian businesses, including retailers, has moved from an IT problem to one affecting the real economy. If disruption slows demand faster than expected, Lomas said, the RBA could cut sooner. She also expects companies to step up spending on cybersecurity over the next year to protect their operations and keep customers' trust.
+
+Not all of the data point the same way. Figures released on Monday showed private sector credit growing 8% over the year to November, with business lending up 11%, a sign that parts of the economy are still borrowing strongly despite higher rates. That tension is likely to keep the RBA cautious about signalling cuts too early.
+
+The next clue comes on Tuesday, when the RBA publishes the minutes of its December meeting, which should show how close the board came to discussing the next move in either direction. The board meets next on 9 February 2027.
+
+
+================================================================================
+TITRE : RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts
+DATE  : 21-12-2026 04:12 UTC
+URL   : https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/
+================================================================================
+
+The minutes are the last major RBA communication of 2026, so the Australian dollar and short-dated Australian bond yields could move on tone. Any detail on conditions for a further hike would challenge growing bets on cuts by mid-2027. Language that downplays energy-driven inflation risk or flags rising unemployment would support them. Holiday-thin liquidity could amplify the reaction. Beyond Tuesday, the January 27 inflation release is the bigger catalyst for February.
+
+---
+
+Earlier:
+
+--Tuesday's RBA minutes should show whether the board's "hold hold" was a true pause or a stepping stone to cuts, with markets already edging their bets toward easing in 2027.
+
+Summary:
+
+The Reserve Bank of Australia publishes the minutes of its December policy meeting on Tuesday, 22 December, at 11:30am Sydney time (00:30 GMT, 19:30 ET on Monday). The minutes give a fuller account of the board's debate than the brief statement issued on decision day, and they arrive as the market argument shifts from whether the RBA will hike again to how soon it might cut.
+
+What happened in December
+
+The board left the cash rate at 4.85%, its highest since 2008, after five increases this year totalling 125 basis points. The vote was unanimous, after November's 6-3 split in favour of a hike. The statement described inflation as elevated and broadly based, expected to stay above 3% for most of 2027, and said financial conditions should remain restrictive for a time. It also acknowledged that unemployment had risen a bit more than expected and that the housing market had weakened significantly.
+
+At her press conference, Governor Michele Bullock called it neither a hawkish nor a dovish hold, but a "hold hold". She said a hold was the only option considered, that it was unclear whether more hikes would be needed, and that a recession was not the central case. She also warned that unemployment probably needs to rise further from its current 4.9% to bring inflation under control.
+
+Five things to look for
+
+First, the case for another hike. Bullock said only a hold was considered, but the minutes may show whether members discussed the conditions under which a further rise would be needed. Any detail there would be read as hawkish.
+
+Second, whether policy is restrictive enough. Bullock framed this as the key question. Language suggesting the board is confident current settings will do the job would support the view that the hiking cycle is over.
+
+Third, the labour market. The statement dropped its earlier description of the jobs market as a little tight, and Bullock said conditions were close to balance. How the board weighs rising unemployment against sticky inflation will shape expectations for 2027.
+
+Fourth, oil and the Middle East. The board flagged risks of higher inflation and weaker growth if the conflict and supply disruptions persist. With crude well below its earlier highs, any sign the board sees less inflation risk from energy would be dovish.
+
+Fifth, any hint of cuts. The December statement gave no sign easing was close. A mention of the conditions for lowering rates, even in general terms, would be a notable shift.
+
+Why it matters
+
+Expectations have been moving towards earlier cuts. Most economists see the first cut around mid to late 2027, with some now pointing to May, as unemployment has risen and confidence and business orders have weakened. But private sector credit grew 8% in the year to November, and inflation remains well above target, which argues for patience.
+
+Minutes that lean dovish could weigh on the Australian dollar and pull Australian bond yields lower, while a hawkish tone would push back against early-cut bets. After the minutes, the next major test is the 27 January inflation release, ahead of the board's 9 February meeting.
+
+Reserve Bank of Australia Governor Bullock heading downstairs to buy half a capuccino.
+
+

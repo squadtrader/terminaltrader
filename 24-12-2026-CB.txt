@@ -118,3 +118,94 @@ Advisory warning: investingLive is not an investment advisor, investingLive prov
 Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
 
 
+================================================================================
+TITRE : PBOC sets USD/ CNY reference rate for today at 6.7040 (vs. estimate at 6.7036)
+DATE  : 24-12-2026 01:15 UTC
+URL   : https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7040-vs-estimate-at-6-7036/
+================================================================================
+
+High risk warning: Foreign exchange trading carries a high level of risk that may not be suitable for all investors. Leverage creates additional risk and loss exposure. Before you decide to trade foreign exchange, carefully consider your investment objectives, experience level, and risk tolerance. You could lose some or all your initial investment; do not invest money that you cannot afford to lose. Educate yourself on the risks associated with foreign exchange trading and seek advice from an independent financial or tax advisor if you have any questions.
+
+Advisory warning: investingLive is not an investment advisor, investingLive provides references and links to selected news, blogs and other sources of economic and market information for informational purposes and as an educational service to its clients and prospects and does not endorse the opinions or recommendations of the blogs or other sources of information. Clients and prospects are advised to carefully consider the opinions and analysis offered in the blogs or other information sources in the context of the client or prospect's individual analysis and decision making. None of the blogs or other sources of information is to be considered as constituting a track record. Past performance is no guarantee of future results and investingLive specifically hereby acknowledges clients and prospects to carefully review all claims and representations made by advisors, bloggers, money managers and system vendors before investing any funds or opening an account with any Forex dealer. Any news, opinions, research, data, or other information contained within this website is provided on an "as-is" basis as a general market commentary and does not constitute investment or trading advice, and we do not purport to present the entire relevant or available public information with respect to a specific market or security. investingLive expressly disclaims any liability for any lost principal or profits which may arise directly or indirectly from the use of or reliance on such information, or with respect to any of the content presented within its website, nor its editorial choices.
+
+Disclaimer: investingLive may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.
+
+
+================================================================================
+TITRE : Two Tokyo CPI numbers to watch on Christmas Day, and why the smaller one matters more
+DATE  : 24-12-2026 01:16 UTC
+URL   : https://investinglive.com/central-banks/two-tokyo-cpi-numbers-to-watch-on-christmas-day-and-why-the-smaller-one-matters-more/
+================================================================================
+
+A core reading above 3.2% could support the yen and lift short-dated Japanese yields, especially if the measure without energy also beats. A miss would make it easier for the BOJ to take its time. With most major markets shut for Christmas, there will be few buyers and sellers, so even a small surprise could move USD/JPY more than usual. Moves in those conditions can also reverse once normal trading resumes.
+
+---
+
+Earlier:
+
+Still to come:
+
+---
+
+Tokyo inflation is expected to climb back above 3% on Christmas Day, but energy and an easy comparison with last year are doing some of the lifting.
+
+Summary:
+
+Tokyo inflation is expected to climb back above 3% in data due on Friday, December 25, giving the Bank of Japan an early look at price pressures as it considers when to raise interest rates again.
+
+December's consumer price figures for the capital are due at 08:30 Tokyo time on Friday, which is 23:30 GMT and 18:30 US Eastern on Thursday. Core CPI, which leaves out fresh food, is forecast to rise 3.2% from a year earlier, up from 2.9% in November. That would be the first reading of 3% or more since June 2025.
+
+Tokyo's numbers matter because they arrive about a month before the national figures, making them a useful guide to where inflation is heading across Japan.
+
+Why the jump may look bigger than it is
+
+Part of the expected rise comes from the comparison with last year. In December 2025, Tokyo core inflation dropped to 2.3% from 2.8% in a single month, helped by lower energy costs. Measuring against that weaker base makes this year's figure look stronger, even if prices are not suddenly rising faster.
+
+Energy is also playing a part. November's increase was driven partly by the end of government subsidies for household utility bills, and higher crude oil prices are still working through to consumers. Rice is pulling the other way, with prices well below their levels of a year ago.
+
+The number to watch
+
+For that reason, the more useful guide may be inflation excluding both fresh food and energy, which the BOJ watches for the underlying trend. It slowed to 2.5% in November and is expected to edge up to 2.6%. A stronger result there would say more about lasting price pressure than a high core figure alone.
+
+What it means for the BOJ
+
+The BOJ raised its policy rate to 1.50% on December 18, and Governor Kazuo Ueda gave no timetable for the next move. A Reuters poll points to 1.75% by the end of March. Ueda has already warned that core inflation could exceed 3% towards the end of the fiscal year in March, so a rise above that level would not surprise the bank by itself. A broader pickup might.
+
+What else is on Friday
+
+Japan's November unemployment rate is due at the same time and is expected to stay at 2.4%. The ratio of job openings to applicants is forecast to hold at 1.19, meaning 119 jobs for every 100 people looking for work.
+
+Tokyo's stock market is open, but Christmas Day closes markets in Hong Kong, Australia, New Zealand, South Korea, the US and most of Europe. After that, attention turns to the BOJ's summary of opinions from its December meeting, due at 23:50 GMT on Sunday (18:50 US Eastern).
+
+
+================================================================================
+TITRE : BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates
+DATE  : 24-12-2026 03:57 UTC
+URL   : https://investinglive.com/central-banks/boj-gov-ueda-says-ai-is-now-a-key-factor-in-how-fast-the-boj-raises-rates/
+================================================================================
+
+The remarks give yen and Japanese bond traders another input for judging the BOJ, without pointing to a date for the next move. Strong AI demand supports the case for more tightening in the near term, especially if a weak yen keeps adding to import costs. The longer-run argument is less clear for bonds, because faster potential growth can raise the level of rates an economy can bear even as productivity cools prices. A sharp fall in chip demand would matter for BOJ expectations as well as for technology shares. USD/JPY was near 161.80 shortly before he spoke.
+
+---
+
+Ueda has put AI on the BOJ's rate-hike checklist: it is adding to prices today, and nobody yet knows how much it might take away tomorrow.
+
+Summary:
+
+Bank of Japan Governor Kazuo Ueda said on Thursday that developments in artificial intelligence will be among the key factors in judging the timing and pace of future interest rate hikes.
+
+Speaking in Tokyo less than a week after the BOJ raised its policy rate to 1.50%, Ueda described AI as a force that could push inflation in opposite directions over time. The headlines did not include any signal on when the next increase might come.
+
+In the short term, he expects rising global demand for AI to put upward pressure on Japan's prices, mainly for durable goods. These are items built to last, such as computers, appliances and cars. Demand has already raised the prices of chips and other goods, he said, and together with a weak yen that has pushed up what businesses charge each other.
+
+The longer-term picture could look quite different. If the use of AI makes workers and companies more productive, the economy would be able to supply more goods and services. Ueda said that could raise Japan's potential growth rate and put downward pressure on inflation.
+
+That leaves the central bank with a difficult judgment. Ueda said it was crucial to assess how such major changes affect underlying inflation and the natural rate of interest, which is the level of rates that neither speeds up nor slows down the economy. If AI raises that level, a given policy rate would be doing less to restrain the economy than it appears. The natural rate cannot be observed directly, so estimates of it are uncertain.
+
+For now, AI is helping Japan's economy, which Ueda said has recovered moderately. Global demand has lifted exports, corporate profits and business investment. Sentiment has also improved among smaller and regional firms, he said, a sign that the gains are reaching beyond the largest manufacturers.
+
+He called for close cooperation between the public and private sectors to deal with AI-related problems and secure its economic benefits.
+
+The next inflation test comes quickly. Tokyo CPI for December is due on Friday morning in Japan (23:30 GMT and 18:30 US Eastern, both Thursday), with the core rate expected to rise to 3.2% from 2.9%.
+
+
